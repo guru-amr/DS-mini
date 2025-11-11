@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Appointment System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Doctor Appointment & Priority Queue System</h1>
+        
+        <div class="form-section">
+            <h2>Book Appointment</h2>
+            <form id="appointmentForm">
+                <input type="text" id="patientName" placeholder="Patient Name" required>
+                <input type="number" id="patientAge" placeholder="Age" required>
+                <select id="priority" required>
+                    <option value="">Select Priority</option>
+                    <option value="1">Emergency (Priority 1)</option>
+                    <option value="2">Urgent (Priority 2)</option>
+                    <option value="3">Normal (Priority 3)</option>
+                </select>
+                <textarea id="symptoms" placeholder="Symptoms/Reason" required></textarea>
+                <button type="submit">Book Appointment</button>
+            </form>
+        </div>
+
+        <div class="queue-section">
+            <h2>Current Queue</h2>
+            <div class="queue-controls">
+                <button id="nextPatient">Call Next Patient</button>
+                <button id="refreshQueue">Refresh Queue</button>
+            </div>
+            <div id="queueList"></div>
+        </div>
+
+        <div class="current-patient">
+            <h2>Currently Serving</h2>
+            <div id="currentPatient">No patient currently being served</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
